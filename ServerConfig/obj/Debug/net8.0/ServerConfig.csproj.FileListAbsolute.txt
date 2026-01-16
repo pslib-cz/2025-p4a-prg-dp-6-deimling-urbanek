@@ -1,0 +1,14 @@
+C:\Users\harry\source\repos\2025-p4a-prg-dp-6-deimling-urbanek\ServerConfig\bin\Debug\net8.0\ServerConfig.exe
+C:\Users\harry\source\repos\2025-p4a-prg-dp-6-deimling-urbanek\ServerConfig\bin\Debug\net8.0\ServerConfig.deps.json
+C:\Users\harry\source\repos\2025-p4a-prg-dp-6-deimling-urbanek\ServerConfig\bin\Debug\net8.0\ServerConfig.runtimeconfig.json
+C:\Users\harry\source\repos\2025-p4a-prg-dp-6-deimling-urbanek\ServerConfig\bin\Debug\net8.0\ServerConfig.dll
+C:\Users\harry\source\repos\2025-p4a-prg-dp-6-deimling-urbanek\ServerConfig\bin\Debug\net8.0\ServerConfig.pdb
+C:\Users\harry\source\repos\2025-p4a-prg-dp-6-deimling-urbanek\ServerConfig\obj\Debug\net8.0\ServerConfig.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\harry\source\repos\2025-p4a-prg-dp-6-deimling-urbanek\ServerConfig\obj\Debug\net8.0\ServerConfig.AssemblyInfoInputs.cache
+C:\Users\harry\source\repos\2025-p4a-prg-dp-6-deimling-urbanek\ServerConfig\obj\Debug\net8.0\ServerConfig.AssemblyInfo.cs
+C:\Users\harry\source\repos\2025-p4a-prg-dp-6-deimling-urbanek\ServerConfig\obj\Debug\net8.0\ServerConfig.csproj.CoreCompileInputs.cache
+C:\Users\harry\source\repos\2025-p4a-prg-dp-6-deimling-urbanek\ServerConfig\obj\Debug\net8.0\ServerConfig.dll
+C:\Users\harry\source\repos\2025-p4a-prg-dp-6-deimling-urbanek\ServerConfig\obj\Debug\net8.0\refint\ServerConfig.dll
+C:\Users\harry\source\repos\2025-p4a-prg-dp-6-deimling-urbanek\ServerConfig\obj\Debug\net8.0\ServerConfig.pdb
+C:\Users\harry\source\repos\2025-p4a-prg-dp-6-deimling-urbanek\ServerConfig\obj\Debug\net8.0\ServerConfig.genruntimeconfig.cache
+C:\Users\harry\source\repos\2025-p4a-prg-dp-6-deimling-urbanek\ServerConfig\obj\Debug\net8.0\ref\ServerConfig.dll
